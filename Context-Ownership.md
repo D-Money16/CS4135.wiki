@@ -1,0 +1,6 @@
+- Gateway : Caylum Hurley
+- Lending : Daragh Downes
+- Catalogue : Oscar Zhou
+- Notifications : Vivian Jently
+- Identity : Joe Considine
+- Book Club : Darragh Quinn
